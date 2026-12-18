@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-18T16:25:33.422474+00:00",
-  "analise_geral": "Hoje a carteira apresenta um desempenho globalmente positivo, impulsionado pela forte recuperação dos mercados acionistas desenvolvidos, nomeadamente nos EUA (IUES +1,83%) e na Europa (IMAE +1,05%). Em contrapartida, o ouro (SGLD -0,79%), os semicondutores (SEMI -0,68%) e os mercados emergentes (IS3N -0,22%) registaram ligeiras correções. A proteção cambial em euros beneficiou os ativos globais e americanos. A componente de obrigações (PIMCO) manteve-se estável. Se a valorização do S&P 500 desequilibrar o perfil de risco, poderá ponderar um ligeiro reequilíbrio para reforçar ativos em correção.",
-  "analise_gerado_em": "2026-12-18T16:25:33.422427+00:00",
+  "atualizado_em": "2026-12-18T20:49:45.774377+00:00",
+  "analise_geral": "Hoje a carteira apresenta um desempenho globalmente positivo, impulsionado sobretudo pelas acções dos mercados desenvolvidos dos EUA (IUES.AS +2,07%) e Globais (IWDE.AS +1,67%), acompanhados pela recuperação na Europa (IMAE.AS +1,05%). Em sentido inverso, os mercados emergentes, os semicondutores e o ouro registam ligeiras correcções, enquanto o fundo de obrigações permanece estável. O equilíbrio entre acções e ativos de protecção continua a funcionar bem. Sugere-se manter a disciplina no plano de investimento e ponderar um reequilíbrio pontual se a exposição a acções norte-americanas tiver ultrapassado a sua alocação alvo.",
+  "analise_gerado_em": "2026-12-18T20:49:45.774318+00:00",
   "alertas_enviados": {
     "IS3N.DE": "2026-12-18",
     "IWDE.AS": "2026-12-18",
@@ -16,9 +16,9 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 44.582,
+        "preco_atual": 44.667,
         "fecho_anterior": 44.679,
-        "variacao_pct": -0.217104232413441
+        "variacao_pct": -0.026858255556302637
       },
       "historico": {
         "intradiario": {
@@ -406,11 +406,27 @@
             },
             {
               "quando": "2026-12-18T16:05:00+00:00",
-              "fecho": 44.57
+              "fecho": 44.59
             },
             {
-              "quando": "2026-12-18T16:07:45+00:00",
-              "fecho": 44.582
+              "quando": "2026-12-18T16:10:00+00:00",
+              "fecho": 44.652
+            },
+            {
+              "quando": "2026-12-18T16:15:00+00:00",
+              "fecho": 44.623
+            },
+            {
+              "quando": "2026-12-18T16:20:00+00:00",
+              "fecho": 44.629
+            },
+            {
+              "quando": "2026-12-18T16:25:00+00:00",
+              "fecho": 44.656
+            },
+            {
+              "quando": "2026-12-18T16:30:00+00:00",
+              "fecho": 44.667
             }
           ]
         },
@@ -2435,7 +2451,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 44.582
+              "fecho": 44.667
             }
           ]
         },
@@ -3043,22 +3059,17 @@
               "fecho": 44.679
             },
             {
-              "quando": "2026-12-18T16:07:45+00:00",
-              "fecho": 44.582
+              "quando": "2026-12-18T16:36:07+00:00",
+              "fecho": 44.667
             }
           ]
         }
       },
       "noticias": [
         {
-          "titulo": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally - Bloomberg.com",
+          "titulo": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally - Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmNCZ2RQU3V6UnNzbGVreWFtb0luWXJCNVVDS2RyQlVhRWk4eFN2eGUyeFVtMGZLUTFvbFRDekp1eHJUZUtzUUJGSmVkbFk2VXRHZy1LcHZ1akowNjc5Z1pONmpHQmFneUpYbnd6Zmh1RmIzVlhyZkw4NlNheUt2Qm1HbFJ6cThUZG95bmpsQjN3OVN4ck1hVGQ4VXNqWVFvS1ZPbWR4aE85ZHJqZWtvMTN3?oc=5",
-          "fonte": "Bloomberg.com"
-        },
-        {
-          "titulo": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2NhdnlwN2VxalVOQVozaFRsTkRkaWRWeHlib3J4UGFVUXNwM2tKWWViLTh2WjcwZlVKeDcxSF9CSFkxVjdRNkppWGN0QUUwQXJTR1M2LUxvd3FodjBkMUVTd002TE9JQURULUwzcUlQVlBoZV9mUkJHVU5UUFdqYVROcXRQYmpGOHJJQk5ZLV90QQ?oc=5",
-          "fonte": "Seeking Alpha"
+          "fonte": "Bloomberg"
         },
         {
           "titulo": "Emerging markets lose their shine as Fed tests two-year rally - Reuters",
@@ -3069,9 +3080,14 @@
           "titulo": "Is Northern Trust Morningstar Emerging Markets Factor Tilt ETF (TLTE) a Strong ETF Right Now? - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOU5iS0ZBbkswUERwX1QwZzEtMndobC1vV2hzekVWTUdyQTY5NjY0U3VpdFdvdTFpUkZiLXF4OHNxY3pWWDJUTy1RdnhMdWxrdVIyR201N0NQVDBBYWVQN2hwYms2elpiM2ZLSFlRSS1PQkIzdVA0akNnYy1sZ0FlM2x4M1otYzN4WGZuSkJwVjNoa3RSeUJUNkcwX18tcmFKbmxMakJaVkxTeE04?oc=5",
           "fonte": "Yahoo Finance"
+        },
+        {
+          "titulo": "Where to Invest in Emerging Market Stocks Beyond the AI Boom - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbk8tSU54V1pUdzl2TGhvUVF3SkYxc0psQk9nWkVPSGczcXVELW00Qnd0dEFkUU1CQ1I4SkhMWkdmTWVZUG9YZk1OeXBIdFNlRHFBRklkVnpEOXVzLWRuTURvRHVXOHJ3b29kSF9Wbk92NXFVeFRMOHdmRGQxSGkweGMtb0FtYW9CS0NQZjZ6SkgwcE4wcEx5cU81WQ?oc=5",
+          "fonte": "Morningstar"
         }
       ],
-      "comentario": "Ligeira descida de 0,22%. Os mercados emergentes enfrentam volatilidade devido às expetativas sobre as taxas da Fed, mas mantêm potencial a longo prazo. Sugere-se a manutenção da posição."
+      "comentario": "Desempenho praticamente neutro (-0,03%). Os mercados emergentes mostram alguma prudência divididos entre perspetivas de rotação e a pressão dos juros norte-americanos. Pode ser prudente manter a posição para diversificação geográﬁca a longo prazo."
     },
     {
       "ticker": "IWDE.AS",
@@ -3079,9 +3095,9 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 113.18,
+        "preco_atual": 114.14,
         "fecho_anterior": 112.26,
-        "variacao_pct": 0.8195261001247119
+        "variacao_pct": 1.6746837698200563
       },
       "historico": {
         "intradiario": {
@@ -3168,8 +3184,8 @@
               "fecho": 113.18
             },
             {
-              "quando": "2026-12-18T15:18:12+00:00",
-              "fecho": 113.18
+              "quando": "2026-12-18T16:10:00+00:00",
+              "fecho": 114.14
             }
           ]
         },
@@ -5210,7 +5226,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 113.18
+              "fecho": 114.14
             }
           ]
         },
@@ -5982,8 +5998,8 @@
               "fecho": 112.26
             },
             {
-              "quando": "2026-12-18T15:18:12+00:00",
-              "fecho": 113.18
+              "quando": "2026-12-18T16:13:02+00:00",
+              "fecho": 114.14
             }
           ]
         }
@@ -6010,7 +6026,7 @@
           "fonte": "Reuters"
         }
       ],
-      "comentario": "Bom desempenho de +0,82%. A cobertura cambial em euros protegeu o investimento num dia favorável para as ações globais. Mantém-se como um pilar sólido de diversificação."
+      "comentario": "Forte valorização de +1,67%, beneficiando do otimismo nas bolsas globais e da cobertura cambial em euros. Um ativo base sólido que continua a impulsionar o crescimento global da carteira."
     },
     {
       "ticker": "IUES.AS",
@@ -6018,9 +6034,9 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 148.95,
+        "preco_atual": 149.3,
         "fecho_anterior": 146.27,
-        "variacao_pct": 1.8322280713748398
+        "variacao_pct": 2.071511588158885
       },
       "historico": {
         "intradiario": {
@@ -6127,8 +6143,16 @@
               "fecho": 148.44
             },
             {
-              "quando": "2026-12-18T16:08:09+00:00",
+              "quando": "2026-12-18T16:05:00+00:00",
               "fecho": 148.95
+            },
+            {
+              "quando": "2026-12-18T16:20:00+00:00",
+              "fecho": 148.87
+            },
+            {
+              "quando": "2026-12-18T16:30:00+00:00",
+              "fecho": 149.3
             }
           ]
         },
@@ -8169,7 +8193,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 148.95
+              "fecho": 149.3
             }
           ]
         },
@@ -8941,8 +8965,8 @@
               "fecho": 146.27
             },
             {
-              "quando": "2026-12-18T16:08:09+00:00",
-              "fecho": 148.95
+              "quando": "2026-12-18T16:35:18+00:00",
+              "fecho": 149.3
             }
           ]
         }
@@ -8954,22 +8978,22 @@
           "fonte": "Yahoo Finance"
         },
         {
-          "titulo": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-          "fonte": "CNBC"
+          "titulo": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+          "fonte": "MarketWatch"
         },
         {
-          "titulo": "S&P 500, Nasdaq open subdued as Micron results halt AI rally - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-          "fonte": "Reuters"
+          "titulo": "Palantir's path from CIA-backed startup to the S&P 500 and AIPCon 12 - qz.com",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlkyNk1VNFFjXzhWVDZ2UVE3TEZINC1qWkNjaUtNUGdKWUtmbFdVNVAtZ3Zna2FDWWg5ZUFhQVlPU1BMenNWMUJOUzJXQzd6OUwwdHBRTldLc0JWRFVXVnZJajRwNGRmcVVfN1dJenEwRG9ncnJRdkoxVUdkQzdnSg?oc=5",
+          "fonte": "qz.com"
         },
         {
-          "titulo": "My S&P 500 Price Target For 2027 - A Wealth of Common Sense",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zT2RZT2E4VkN6VEdkWUttdER2dXhnY05pSExOc1VQV0JyOWdELVZJVnhDa29iZ3lZbU5uWHQ3MkFOTkZ5OHBOUUFFRmxjZ2lLaEZhbVZTVEdQNWlQRkQ3UGh6Rk1HOXVKb2VsUk5fZzVUVm05MDhSSURUMV96QQ?oc=5",
-          "fonte": "A Wealth of Common Sense"
+          "titulo": "This S&P 500 Chart Explains Today’s Stock Market Surge - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeTRPcVZKZUJEcUtQTE5WMDVaRXFoeXJnaXptOHJYa0N4RlUtMEt3NFlFZE5WajQzMzRHNmk3ZVF4d0QwVzJBanVTZDZ6NXl4RFZDc0NfQ2pyRS1nMnhFTjQ0MzBXV0thWEtLajE2Y212aklOWjlmUzV0VUtBNkVTMUt1b3NDVGhERU10Q0d4MHhtZUtjTmg5X1V0OHJHbFZTWFA2d1J5RUxEdG83M3FqNFJBZHNLekxqSjBWMDhGeHhSVGotd1QtbHJPem9zeC1kUVZ4OTE3b1cxSV9HbHp0VHZ3?oc=5",
+          "fonte": "Barron's"
         }
       ],
-      "comentario": "Destaque do dia com +1,83%, impulsionado pelo setor tecnológico nos EUA. Consoante o peso atual na carteira, poderá fazer sentido avaliar se é necessário realizar algumas mais-valias."
+      "comentario": "O maior ganho do dia (+2,07%), embalado pela forte recuperação em Wall Street. A proteção cambial permitiu capturar a totalidade do movimento positivo das acções americanas. Sugere-se monitorizar o peso acumulado na carteira."
     },
     {
       "ticker": "0P0000X83O.F",
@@ -12841,17 +12865,17 @@
           "fonte": "Forbes"
         },
         {
-          "titulo": "The Bond Market’s Long Winter May Be Ending - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMkxZN2pjdVZEVjQwTk50RlV0b2FfMFY2OWV0ajluUXExYzgzekIxY2FfSVQtRXhRMlpBM3pMbkVGeXo3WWM2b28tdXZrTmV6Y21YNVNqVXIxUEFVRHowVzNkQ2RILW5XMXVzaG9KRW5JQmJLaEZZX2MxQ1IwcEtXX0dQQ3h5NHZyQURZQU1ZUzRhLVVFaGVkYnZzSGxXUQ?oc=5",
-          "fonte": "Bloomberg"
-        },
-        {
           "titulo": "Where to Find Opportunities in the Bond Market - Morningstar",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTYUVXdVVTWVZlLTA5TzllMGRKTmJRQTBWZWpiVzRGUUYyTDBGNmE3MTBnZ0tPTF9CaDdHYjBaY09xSVZqZHJoODV0QWpZVTJtQ3poT3F4dF90RXJzU2JtalBuaEFiNVAtT09nTGg2RzJpcjFCLW40QXRR?oc=5",
           "fonte": "Morningstar"
+        },
+        {
+          "titulo": "Bonds are paying their way again | 2027 Global Market Outlook - T. Rowe Price",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2V6WnpkU2xyZ1BlSDdKWmk0bkxRck5zeHBiSDdRWkJoWmhzTGdaUlRXNnB6bU5zVi1ldGIwNGtlTzU5SGdQTm5DUWhhUzdXWWNlWS1NU21pOTZ3T3ZFMFNGTU56akpXcWpnZ3ZKMUZyZVVJZnpYa1hMdVR2S21SbjZDei1Ra3pFLWtMakE2RnlhclVwR05GcGhHNVYzWXlJeGlwUTJaU0QxSXo5aXZKRjFXaFNPT2s?oc=5",
+          "fonte": "T. Rowe Price"
         }
       ],
-      "comentario": "Variação residual de -0,14%. O mercado obrigatório oferece estabilidade e rendimento num cenário de transição de taxas. Excelente ativo para atenuar a volatilidade das ações."
+      "comentario": "Ligeiro ajuste de -0,14%. Cumpre a sua função de estabilidade e geração de rendimento em ativos de rendimento fixo, ajudando a mitigar eventuais oscilações nos mercados acionistas."
     },
     {
       "ticker": "IMAE.AS",
@@ -12859,9 +12883,9 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 105.03,
+        "preco_atual": 105.025,
         "fecho_anterior": 103.935,
-        "variacao_pct": 1.0535430798094951
+        "variacao_pct": 1.0487323808149356
       },
       "historico": {
         "intradiario": {
@@ -13154,6 +13178,26 @@
             {
               "quando": "2026-12-18T16:00:00+00:00",
               "fecho": 105.03
+            },
+            {
+              "quando": "2026-12-18T16:10:00+00:00",
+              "fecho": 105.06
+            },
+            {
+              "quando": "2026-12-18T16:15:00+00:00",
+              "fecho": 105.08
+            },
+            {
+              "quando": "2026-12-18T16:20:00+00:00",
+              "fecho": 105.085
+            },
+            {
+              "quando": "2026-12-18T16:25:00+00:00",
+              "fecho": 105.155
+            },
+            {
+              "quando": "2026-12-18T16:30:00+00:00",
+              "fecho": 105.025
             }
           ]
         },
@@ -15202,7 +15246,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 105.03
+              "fecho": 105.025
             }
           ]
         },
@@ -16034,35 +16078,35 @@
               "fecho": 103.935
             },
             {
-              "quando": "2026-12-18T16:00:00+00:00",
-              "fecho": 105.03
+              "quando": "2026-12-18T16:35:16+00:00",
+              "fecho": 105.025
             }
           ]
         }
       },
       "noticias": [
         {
-          "titulo": "Citi and HSBC See Record Winning Streak for European Stocks - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamhQTWUwQ2ZwcklpcTFocE9lWGIxcU96VC1tVUxNMDBjblNxRUt0OXVub3hDSlo2ZXZUSjhMdmNsVThMcUFRYXV6TjNTZVZsd0ZzSWIza3ZWS1Bsa0NFajdBUl9YdWVNaEpRaWZ3Y1NRV3NwSkxPYUlOLWdzZWhfTWpmZUVpQllLWGVMRENyX2hfcUNhQ2pIODhiMC1UZG1NTVJMeTd5ejJ3NWo1Nm1z?oc=5",
-          "fonte": "Bloomberg.com"
+          "titulo": "European funds lead weekly inflows into global equity funds in the week to December 16 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUhfYTB3SnVEaUpSTE9BLWRwT0FVanRSUW56d2Y1Z2dUSkZRLU9jRG5GSk5qNXFhS29FaEctVUM4Nkw1cE4xaTFRQVB5VGZTSU5IazJCSmhvRlo3aGwxNFVtbVJnVTNRdzF5M1BMY0lub3lWdTRIZUJvTHI5QXBsd2xn?oc=5",
+          "fonte": "Reuters"
         },
         {
-          "titulo": "European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHZmRGNyVjVzOG5TN3dfMFY1Q3hRSEtNQjViejdCUnJhZjZMU3EyNTJlY0Y2UW1GNG9iTzZpT3BwT09sM3RuWnZ5V1A0UW9yUXpVb1RiblpfeVpNSk15T3VORkJqcDNFLVQteG9SMlNBRFlzNlY2R2w4NGdSM3p4QVNFM3RMdUhKbmN6cUFtZy1TanFWRmNIRHR4TmZLQ2Z1VzVrNVdibw?oc=5",
-          "fonte": "Reuters"
+          "titulo": "Citi and HSBC See Record Winning Streak for European Stocks - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamhQTWUwQ2ZwcklpcTFocE9lWGIxcU96VC1tVUxNMDBjblNxRUt0OXVub3hDSlo2ZXZUSjhMdmNsVThMcUFRYXV6TjNTZVZsd0ZzSWIza3ZWS1Bsa0NFajdBUl9YdWVNaEpRaWZ3Y1NRV3NwSkxPYUlOLWdzZWhfTWpmZUVpQllLWGVMRENyX2hfcUNhQ2pIODhiMC1UZG1NTVJMeTd5ejJ3NWo1Nm1z?oc=5",
+          "fonte": "Bloomberg"
+        },
+        {
+          "titulo": "European stocks rise amid U.S. approval of Novo obesity shot, ECB decision - Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFpWaW50Mjk4aEpDbVNhNXJVR183ZEIwN2l1MWJEYnFNdk5lejV4TFl3NjRUTUM5dlhub201SVZEQlZVcWR2ZHNVSWNXS1ZOZVhTN0l2NUs4ckNjZ0xqd2VqLXBTZWtnVzFaU0p0WENTVXhaVlhfem5vNExaTmlPLW1neVZ4U1otcm5FeTBaMGNoU3hUVE5fSUJxa1J0eElibHFFUGRtM2pyOFBiQUEybVRHeUtJcTZWbHpXU1EtcHVQVFFvRVpFZ0N3?oc=5",
+          "fonte": "Investing.com"
         },
         {
           "titulo": "European shares slide as soft euro zone PMI data adds to growth fears - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS25iZE9XeGpBUnJSa09OdzlULW9HbXZmMk9mZHZvNmowbkdENkY3TmhteU1zTTQyQXJtQWw0QnZ1N2hRb3dzYkFSVmpBaUlLaDl5MVpFYldBNHZ2UmJIY21UNnRBVEdQOVRLVVVPbnYwSXdHVktPQ2h5bTVTQkJDRXNMTXcwY0RKbTJMNlFnRHZHcWt2eTJhdVJVRGVDSmhVczMzell3?oc=5",
           "fonte": "Yahoo Finance"
-        },
-        {
-          "titulo": "European stocks steady amid U.S. approval of Novo obesity shot, ECB decision - Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFpWaW50Mjk4aEpDbVNhNXJVR183ZEIwN2l1MWJEYnFNdk5lejV4TFl3NjRUTUM5dlhub201SVZEQlZVcWR2ZHNVSWNXS1ZOZVhTN0l2NUs4ckNjZ0xqd2VqLXBTZWtnVzFaU0p0WENTVXhaVlhfem5vNExaTmlPLW1neVZ4U1otcm5FeTBaMGNoU3hUVE5fSUJxa1J0eElibHFFUGRtM2pyOFBiQUEybVRHeUtJcTZWbHpXU1EtcHVQVFFvRVpFZ0N3?oc=5",
-          "fonte": "Investing.com"
         }
       ],
-      "comentario": "Valorização positiva de +1,05%, a acompanhar a recuperação das bolsas europeias. Apesar das incertezas económicas na zona euro, é um ativo chave para exposição ao mercado europeu."
+      "comentario": "Boa sessão com subida de +1,05%, refletindo os fluxos de capital positivos para o mercado europeu. Mantém uma tendência de solidez recomendável para equilíbrio geográfico."
     },
     {
       "ticker": "SEMI.AS",
@@ -16070,9 +16114,9 @@
       "categoria": "watchlist",
       "preco": {
         "ok": true,
-        "preco_atual": 16.13,
+        "preco_atual": 16.158,
         "fecho_anterior": 16.24,
-        "variacao_pct": -0.6773399014778291
+        "variacao_pct": -0.5049261083743669
       },
       "historico": {
         "intradiario": {
@@ -16272,11 +16316,27 @@
             },
             {
               "quando": "2026-12-18T16:05:00+00:00",
-              "fecho": 16.12
+              "fecho": 16.13
             },
             {
-              "quando": "2026-12-18T16:08:21+00:00",
-              "fecho": 16.13
+              "quando": "2026-12-18T16:10:00+00:00",
+              "fecho": 16.18
+            },
+            {
+              "quando": "2026-12-18T16:15:00+00:00",
+              "fecho": 16.138
+            },
+            {
+              "quando": "2026-12-18T16:20:00+00:00",
+              "fecho": 16.152
+            },
+            {
+              "quando": "2026-12-18T16:25:00+00:00",
+              "fecho": 16.162
+            },
+            {
+              "quando": "2026-12-18T16:30:00+00:00",
+              "fecho": 16.158
             }
           ]
         },
@@ -18325,7 +18385,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 16.13
+              "fecho": 16.158
             }
           ]
         },
@@ -19457,16 +19517,16 @@
               "fecho": 16.24
             },
             {
-              "quando": "2026-12-18T16:08:21+00:00",
-              "fecho": 16.13
+              "quando": "2026-12-18T16:35:00+00:00",
+              "fecho": 16.158
             }
           ]
         }
       },
       "noticias": [
         {
-          "titulo": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+          "titulo": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3Y3NFVodUJ4Q2dLOExiN2J2d2lPcThEQ0M2MmxkeGtTUWh6dWF4NkgxNklpSmpYcV96MUNQWXRSQUZoNFFSTlRPOUNQdnhGSWF0RkRGWllOdW5DWm5fWkNsazdYbURMNDM2b0NMa2hTMVlqZGhuOE5YNUVqZmRDdDNObGpTVWowM014czRDSTRxblJWdjhHSTdMRmU0MFZaeUVUZDlvczg?oc=5",
           "fonte": "Yahoo Finance"
         },
         {
@@ -19475,17 +19535,17 @@
           "fonte": "TheStreet"
         },
         {
-          "titulo": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWS1VQVNMRnotQzJwR1Y1ZUhfUDkyQUJCWmZOSk85aG5ENWxkWmg3bXFxN1A0cXdwT2ZCeXAzYnpuUUw2MzJNcUFNRWVlczJlOE5ZbFdUSmxCX1ZnN2NFazhNN2JoZkxaNkd6anR0cEswVzVyRG5OSXZoRmsxLW1JUEdaRGszeE5IUXpkdUI5Y0RTZWR2WUFNVzlfd1plTFl0UVE?oc=5",
-          "fonte": "Yahoo Finance"
-        },
-        {
           "titulo": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXg5QW1PWUFWNDVEdWJnU0NFcGZMYkZYeVVMbS11ZDJxRTd5TEJCZFp0Ukk5b2IwemJGT2hhSmVMd3VQNHFaX3VRN0ZhVnJBUV9TcS1NNk1URElkZFJELUxUcmpUQW1zNmhyTUtiTmV4enRqYmlwa2txX3ZZQkpTM25sTXAxaFJJQnVUTUZja0FFX09WMzJiWTVjaTNBMFZWSlhlTGdObmtiWXZIb2JhSUNHM3g?oc=5",
           "fonte": "The Motley Fool"
+        },
+        {
+          "titulo": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027 (AMD) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE5YYldyckpSM2h6VFlZWXk0Y3A0Wk5Tajh1c2Y3ZTJ1Uk9HOHFRU2JEWjFUVWVsYVo1QWhYT3B3c2RLTmFTeFFnV0Q4cWI5ZjZPZDhwSkIyaVk2SE1pTEktOU1lUklkNV9rbTlUbTRaTGo4WFVlRnpQczJsTGwyYXRlSXV4dHMzWjdOeGRLOWRra0JyODh1LXdJeGJVanRjTTVudnp1Mk4?oc=5",
+          "fonte": "Seeking Alpha"
         }
       ],
-      "comentario": "Recuo de 0,68% num setor naturalmente mais volátil e sensível a notícias geopolíticas. Para investidores de longo prazo, estas oscilações são normais e requerem acompanhamento calmo."
+      "comentario": "Ligeiro recuo de -0,50%, perfeitamente normal num setor tecnológico caracterizado por maior volatilidade. É um ativo de elevado potencial temático que exige uma perspetiva de longo prazo."
     },
     {
       "ticker": "SGLD.AS",
@@ -19493,9 +19553,9 @@
       "categoria": "watchlist",
       "preco": {
         "ok": true,
-        "preco_atual": 327.35,
+        "preco_atual": 328.39,
         "fecho_anterior": 329.96,
-        "variacao_pct": -0.7910049702994172
+        "variacao_pct": -0.47581525033337174
       },
       "historico": {
         "intradiario": {
@@ -19726,8 +19786,20 @@
               "fecho": 327.18
             },
             {
-              "quando": "2026-12-18T15:56:28+00:00",
+              "quando": "2026-12-18T15:55:00+00:00",
               "fecho": 327.35
+            },
+            {
+              "quando": "2026-12-18T16:20:00+00:00",
+              "fecho": 328.42
+            },
+            {
+              "quando": "2026-12-18T16:25:00+00:00",
+              "fecho": 328.44
+            },
+            {
+              "quando": "2026-12-18T16:30:00+00:00",
+              "fecho": 328.39
             }
           ]
         },
@@ -21768,7 +21840,7 @@
             },
             {
               "quando": "2026-12-18T08:00:00+00:00",
-              "fecho": 327.35
+              "fecho": 328.39
             }
           ]
         },
@@ -22248,17 +22320,17 @@
               "fecho": 329.96
             },
             {
-              "quando": "2026-12-18T15:56:28+00:00",
-              "fecho": 327.35
+              "quando": "2026-12-18T16:35:18+00:00",
+              "fecho": 328.39
             }
           ]
         }
       },
       "noticias": [
         {
-          "titulo": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-          "fonte": "Reuters"
+          "titulo": "Current price of gold as of December 18, 2026 - Fortune",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
+          "fonte": "Fortune"
         },
         {
           "titulo": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop - Kitco",
@@ -22276,7 +22348,7 @@
           "fonte": "FXStreet"
         }
       ],
-      "comentario": "Queda de 0,79% com a oscilação do preço do ouro e estabilização do dólar. O ouro continua a ser uma boa sugestão como refúgio e proteção contra a inflação."
+      "comentario": "O ouro recuou -0,48% numa consolidação habitual após recentes valorizações. Continua a desempenhar um papel relevante como reserva de valor e proteção na carteira."
     }
   ]
 }
