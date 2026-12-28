@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-28T01:18:36.607056+00:00",
-  "analise_geral": "Hoje a carteira apresenta um desempenho globalmente positivo, impulsionado maioritariamente pelo setor dos semicondutores (SEMI.AS) e pelo ouro (SGLD.AS), acompanhados pela força no mercado acionista norte-americano e mundial. Os mercados emergentes e a Europa mantêm ganhos mais moderados, enquanto o fundo de rendimento fixo (PIMCO Income) se mostra estável. Com a maioria dos ativos em terreno positivo, poderá ser um bom momento para acompanhar a evolução das taxas de juro e o desempenho tecnológico. Caso pretenda reequilibrar a carteira, ponderar se a exposição a setores de maior volatilidade, como os semicondutores, se alinha com o seu perfil de risco e objetivos de longo prazo.",
-  "analise_gerado_em": "2026-12-28T01:18:36.607010+00:00",
+  "atualizado_em": "2026-12-28T08:21:41.824868+00:00",
+  "analise_geral": "A carteira apresenta um dia maioritariamente negativo, impulsionado pela forte queda no setor dos semicondutores (SEMI.AS, -3,22%) e no ouro (SGLD.AS, -1,00%). Os mercados emergentes também recuaram ligeiramente, enquanto as acoes globais, dos EUA e da Europa registaram perdas marginais. A componente de rendimento fixo (PIMCO) manteve-se estavel. Numa perspetiva global, a volatilidade no setor tecnologico e as tensoes comerciais continuam a influenciar o sentimento. Sugere-se manter a calma e ponderar se este movimento pontual justifica algum rebalanceamento de acordo com o seu perfil de risco.",
+  "analise_gerado_em": "2026-12-28T08:21:41.824826+00:00",
   "alertas_enviados": {
     "IS3N.DE": "2026-12-18",
     "IWDE.AS": "2026-12-18",
@@ -16,435 +16,27 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 44.179,
-        "fecho_anterior": 44.034,
-        "variacao_pct": 0.32929100240723785
+        "preco_atual": 43.857,
+        "fecho_anterior": 44.179,
+        "variacao_pct": -0.7288530749903862
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-23T08:00:00+00:00",
-              "fecho": 44.145
+              "quando": "2026-12-28T08:00:00+00:00",
+              "fecho": 43.807
             },
             {
-              "quando": "2026-12-23T08:05:00+00:00",
-              "fecho": 44.177
-            },
-            {
-              "quando": "2026-12-23T08:10:00+00:00",
-              "fecho": 44.157
-            },
-            {
-              "quando": "2026-12-23T08:15:00+00:00",
-              "fecho": 44.148
-            },
-            {
-              "quando": "2026-12-23T08:20:00+00:00",
-              "fecho": 44.122
-            },
-            {
-              "quando": "2026-12-23T08:25:00+00:00",
-              "fecho": 44.11
-            },
-            {
-              "quando": "2026-12-23T08:30:00+00:00",
-              "fecho": 44.115
-            },
-            {
-              "quando": "2026-12-23T08:35:00+00:00",
-              "fecho": 44.11
-            },
-            {
-              "quando": "2026-12-23T08:40:00+00:00",
-              "fecho": 44.104
-            },
-            {
-              "quando": "2026-12-23T08:45:00+00:00",
-              "fecho": 44.154
-            },
-            {
-              "quando": "2026-12-23T08:50:00+00:00",
-              "fecho": 44.136
-            },
-            {
-              "quando": "2026-12-23T08:55:00+00:00",
-              "fecho": 44.158
-            },
-            {
-              "quando": "2026-12-23T09:00:00+00:00",
-              "fecho": 44.151
-            },
-            {
-              "quando": "2026-12-23T09:05:00+00:00",
-              "fecho": 44.128
-            },
-            {
-              "quando": "2026-12-23T09:10:00+00:00",
-              "fecho": 44.172
-            },
-            {
-              "quando": "2026-12-23T09:15:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T09:20:00+00:00",
-              "fecho": 44.14
-            },
-            {
-              "quando": "2026-12-23T09:25:00+00:00",
-              "fecho": 44.11
-            },
-            {
-              "quando": "2026-12-23T09:30:00+00:00",
-              "fecho": 44.105
-            },
-            {
-              "quando": "2026-12-23T09:35:00+00:00",
-              "fecho": 44.13
-            },
-            {
-              "quando": "2026-12-23T09:40:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T09:45:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T09:50:00+00:00",
-              "fecho": 44.162
-            },
-            {
-              "quando": "2026-12-23T09:55:00+00:00",
-              "fecho": 44.179
-            },
-            {
-              "quando": "2026-12-23T10:00:00+00:00",
-              "fecho": 44.152
-            },
-            {
-              "quando": "2026-12-23T10:05:00+00:00",
-              "fecho": 44.16
-            },
-            {
-              "quando": "2026-12-23T10:10:00+00:00",
-              "fecho": 44.19
-            },
-            {
-              "quando": "2026-12-23T10:15:00+00:00",
-              "fecho": 44.206
-            },
-            {
-              "quando": "2026-12-23T10:20:00+00:00",
-              "fecho": 44.196
-            },
-            {
-              "quando": "2026-12-23T10:25:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T10:30:00+00:00",
-              "fecho": 44.186
-            },
-            {
-              "quando": "2026-12-23T10:35:00+00:00",
-              "fecho": 44.16
-            },
-            {
-              "quando": "2026-12-23T10:40:00+00:00",
-              "fecho": 44.183
-            },
-            {
-              "quando": "2026-12-23T10:45:00+00:00",
-              "fecho": 44.2
-            },
-            {
-              "quando": "2026-12-23T10:50:00+00:00",
-              "fecho": 44.22
-            },
-            {
-              "quando": "2026-12-23T10:55:00+00:00",
-              "fecho": 44.19
-            },
-            {
-              "quando": "2026-12-23T11:00:00+00:00",
-              "fecho": 44.2
-            },
-            {
-              "quando": "2026-12-23T11:05:00+00:00",
-              "fecho": 44.189
-            },
-            {
-              "quando": "2026-12-23T11:10:00+00:00",
-              "fecho": 44.19
-            },
-            {
-              "quando": "2026-12-23T11:15:00+00:00",
-              "fecho": 44.166
-            },
-            {
-              "quando": "2026-12-23T11:20:00+00:00",
-              "fecho": 44.169
-            },
-            {
-              "quando": "2026-12-23T11:25:00+00:00",
-              "fecho": 44.166
-            },
-            {
-              "quando": "2026-12-23T11:30:00+00:00",
-              "fecho": 44.154
-            },
-            {
-              "quando": "2026-12-23T11:35:00+00:00",
-              "fecho": 44.155
-            },
-            {
-              "quando": "2026-12-23T11:40:00+00:00",
-              "fecho": 44.17
-            },
-            {
-              "quando": "2026-12-23T11:45:00+00:00",
-              "fecho": 44.193
-            },
-            {
-              "quando": "2026-12-23T11:50:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T11:55:00+00:00",
-              "fecho": 44.139
-            },
-            {
-              "quando": "2026-12-23T12:00:00+00:00",
-              "fecho": 44.126
-            },
-            {
-              "quando": "2026-12-23T12:05:00+00:00",
-              "fecho": 44.129
-            },
-            {
-              "quando": "2026-12-23T12:10:00+00:00",
-              "fecho": 44.165
-            },
-            {
-              "quando": "2026-12-23T12:15:00+00:00",
-              "fecho": 44.14
-            },
-            {
-              "quando": "2026-12-23T12:20:00+00:00",
-              "fecho": 44.128
-            },
-            {
-              "quando": "2026-12-23T12:25:00+00:00",
-              "fecho": 44.12
-            },
-            {
-              "quando": "2026-12-23T12:30:00+00:00",
-              "fecho": 44.117
-            },
-            {
-              "quando": "2026-12-23T12:35:00+00:00",
-              "fecho": 44.121
-            },
-            {
-              "quando": "2026-12-23T12:40:00+00:00",
-              "fecho": 44.145
-            },
-            {
-              "quando": "2026-12-23T12:45:00+00:00",
-              "fecho": 44.16
-            },
-            {
-              "quando": "2026-12-23T12:50:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T12:55:00+00:00",
-              "fecho": 44.187
-            },
-            {
-              "quando": "2026-12-23T13:00:00+00:00",
-              "fecho": 44.155
-            },
-            {
-              "quando": "2026-12-23T13:05:00+00:00",
-              "fecho": 44.16
-            },
-            {
-              "quando": "2026-12-23T13:10:00+00:00",
-              "fecho": 44.148
-            },
-            {
-              "quando": "2026-12-23T13:15:00+00:00",
-              "fecho": 44.117
-            },
-            {
-              "quando": "2026-12-23T13:20:00+00:00",
-              "fecho": 44.118
-            },
-            {
-              "quando": "2026-12-23T13:25:00+00:00",
-              "fecho": 44.143
-            },
-            {
-              "quando": "2026-12-23T13:30:00+00:00",
-              "fecho": 44.034
-            },
-            {
-              "quando": "2026-12-23T13:35:00+00:00",
-              "fecho": 44.065
-            },
-            {
-              "quando": "2026-12-23T13:40:00+00:00",
-              "fecho": 44.03
-            },
-            {
-              "quando": "2026-12-23T13:45:00+00:00",
-              "fecho": 44.02
-            },
-            {
-              "quando": "2026-12-23T13:50:00+00:00",
-              "fecho": 44.034
-            },
-            {
-              "quando": "2026-12-23T13:55:00+00:00",
-              "fecho": 44.008
-            },
-            {
-              "quando": "2026-12-23T14:00:00+00:00",
-              "fecho": 44.035
-            },
-            {
-              "quando": "2026-12-23T14:05:00+00:00",
-              "fecho": 44.047
-            },
-            {
-              "quando": "2026-12-23T14:10:00+00:00",
-              "fecho": 44.036
-            },
-            {
-              "quando": "2026-12-23T14:15:00+00:00",
-              "fecho": 44.02
-            },
-            {
-              "quando": "2026-12-23T14:20:00+00:00",
-              "fecho": 44.019
-            },
-            {
-              "quando": "2026-12-23T14:25:00+00:00",
-              "fecho": 44.0
-            },
-            {
-              "quando": "2026-12-23T14:30:00+00:00",
-              "fecho": 44.028
-            },
-            {
-              "quando": "2026-12-23T14:35:00+00:00",
-              "fecho": 44.055
-            },
-            {
-              "quando": "2026-12-23T14:40:00+00:00",
-              "fecho": 44.221
-            },
-            {
-              "quando": "2026-12-23T14:45:00+00:00",
-              "fecho": 44.296
-            },
-            {
-              "quando": "2026-12-23T14:50:00+00:00",
-              "fecho": 44.206
-            },
-            {
-              "quando": "2026-12-23T14:55:00+00:00",
-              "fecho": 44.239
-            },
-            {
-              "quando": "2026-12-23T15:00:00+00:00",
-              "fecho": 44.246
-            },
-            {
-              "quando": "2026-12-23T15:05:00+00:00",
-              "fecho": 44.195
-            },
-            {
-              "quando": "2026-12-23T15:10:00+00:00",
-              "fecho": 44.23
-            },
-            {
-              "quando": "2026-12-23T15:15:00+00:00",
-              "fecho": 44.095
-            },
-            {
-              "quando": "2026-12-23T15:20:00+00:00",
-              "fecho": 44.114
-            },
-            {
-              "quando": "2026-12-23T15:25:00+00:00",
-              "fecho": 44.108
-            },
-            {
-              "quando": "2026-12-23T15:30:00+00:00",
-              "fecho": 44.11
-            },
-            {
-              "quando": "2026-12-23T15:35:00+00:00",
-              "fecho": 44.051
-            },
-            {
-              "quando": "2026-12-23T15:40:00+00:00",
-              "fecho": 44.1
-            },
-            {
-              "quando": "2026-12-23T15:45:00+00:00",
-              "fecho": 44.114
-            },
-            {
-              "quando": "2026-12-23T15:50:00+00:00",
-              "fecho": 44.119
-            },
-            {
-              "quando": "2026-12-23T16:00:00+00:00",
-              "fecho": 44.127
-            },
-            {
-              "quando": "2026-12-23T16:05:00+00:00",
-              "fecho": 44.16
-            },
-            {
-              "quando": "2026-12-23T16:10:00+00:00",
-              "fecho": 44.175
-            },
-            {
-              "quando": "2026-12-23T16:15:00+00:00",
-              "fecho": 44.15
-            },
-            {
-              "quando": "2026-12-23T16:20:00+00:00",
-              "fecho": 44.163
-            },
-            {
-              "quando": "2026-12-23T16:25:00+00:00",
-              "fecho": 44.14
-            },
-            {
-              "quando": "2026-12-23T16:30:00+00:00",
-              "fecho": 44.179
+              "quando": "2026-12-28T08:05:06+00:00",
+              "fecho": 43.857
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-23T08:00:00+00:00",
-              "fecho": 33.052
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 32.92
-            },
             {
               "quando": "2024-12-30T07:00:00+00:00",
               "fecho": 32.737
@@ -2448,6 +2040,10 @@
             {
               "quando": "2026-12-23T08:00:00+00:00",
               "fecho": 44.179
+            },
+            {
+              "quando": "2026-12-28T08:05:06+00:00",
+              "fecho": 43.857
             }
           ]
         },
@@ -3055,8 +2651,8 @@
               "fecho": 44.179
             },
             {
-              "quando": "2026-12-23T16:35:48+00:00",
-              "fecho": 44.179
+              "quando": "2026-12-28T08:05:06+00:00",
+              "fecho": 43.857
             }
           ]
         }
@@ -3083,7 +2679,7 @@
           "fonte": "Bloomberg.com"
         }
       ],
-      "comentario": "O ETF de mercados emergentes apresenta um ligeiro ganho de +0,33%. Apesar do abrandamento temporário do otimismo com as taxas da Fed, a extensão de tréguas comerciais atenua alguns riscos. Poderá ser interessante manter uma perspetiva de longo prazo, dado o potencial de crescimento da região."
+      "comentario": "O fundo de mercados emergentes caiu 0,73%, refletindo as incertezas quanto as politicas do Fed e o comercio global. Pode ser sensato acompanhar o impacto cambial antes de efetuar novos reforcos nesta regiao."
     },
     {
       "ticker": "IWDE.AS",
@@ -3091,75 +2687,27 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 116.02,
-        "fecho_anterior": 115.08,
-        "variacao_pct": 0.8168230795968002
+        "preco_atual": 115.84,
+        "fecho_anterior": 115.98,
+        "variacao_pct": -0.12071046732195255
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-24T08:00:00+00:00",
-              "fecho": 115.86
+              "quando": "2026-12-28T08:00:00+00:00",
+              "fecho": 115.82
             },
             {
-              "quando": "2026-12-24T08:40:00+00:00",
-              "fecho": 115.92
-            },
-            {
-              "quando": "2026-12-24T09:00:00+00:00",
-              "fecho": 115.92
-            },
-            {
-              "quando": "2026-12-24T09:05:00+00:00",
-              "fecho": 115.94
-            },
-            {
-              "quando": "2026-12-24T09:30:00+00:00",
-              "fecho": 115.9
-            },
-            {
-              "quando": "2026-12-24T09:45:00+00:00",
-              "fecho": 115.98
-            },
-            {
-              "quando": "2026-12-24T09:55:00+00:00",
-              "fecho": 115.96
-            },
-            {
-              "quando": "2026-12-24T10:05:00+00:00",
-              "fecho": 116.0
-            },
-            {
-              "quando": "2026-12-24T11:20:00+00:00",
-              "fecho": 115.98
-            },
-            {
-              "quando": "2026-12-24T11:35:00+00:00",
-              "fecho": 116.04
-            },
-            {
-              "quando": "2026-12-24T12:20:00+00:00",
-              "fecho": 116.04
-            },
-            {
-              "quando": "2026-12-24T12:35:00+00:00",
-              "fecho": 115.98
+              "quando": "2026-12-28T08:05:13+00:00",
+              "fecho": 115.84
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-24T08:00:00+00:00",
-              "fecho": 93.17
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 93.17
-            },
             {
               "quando": "2024-12-30T08:00:00+00:00",
               "fecho": 92.325
@@ -5179,6 +4727,10 @@
             {
               "quando": "2026-12-24T08:00:00+00:00",
               "fecho": 115.98
+            },
+            {
+              "quando": "2026-12-28T08:05:13+00:00",
+              "fecho": 115.84
             }
           ]
         },
@@ -5950,8 +5502,8 @@
               "fecho": 115.98
             },
             {
-              "quando": "2026-12-24T12:38:05+00:00",
-              "fecho": 116.02
+              "quando": "2026-12-28T08:05:13+00:00",
+              "fecho": 115.84
             }
           ]
         }
@@ -5973,12 +5525,12 @@
           "fonte": "MSCI"
         },
         {
-          "titulo": "Global Stock Market Rally: The MSCI World Index Reached a New Record High Yesterday and Surpassed Pre-recession Peak - American Enterprise Institute - AEI",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcWNwc1hnMGlOQUM3bDFKc1hBeVc4dU1aTG9aeHhPYkNKUkRNN1d0RGtLTDJsZ3VEOVhBSTd1aFF2N0NWaHV6MmtQaV9Ybmk2bm5PSWt0UmszQWdBT1lzcVFnMzJ0ZU94ZnVLc0RQMGFBdk8wc0RtS1F5VGI1aGtRVzM2RlhfQl91RXp3Rk1BMHNZT0VTZEVZZTYzWkVrZkRxOTRWeEs3aG9xV05NMGt0Q3NGWjZkeVJOS1hKM1MyVEs0TTZlT1RsMXlkSE5sTF9pRmlpV1RGbGMzemNhbU9R?oc=5",
-          "fonte": "American Enterprise Institute - AEI"
+          "titulo": "Time to Equal Weight Global Equities? - VanEck",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUpHcWdTcElXWDRXNExqWnJyMlp4cmhfa3RQN2RTMUNrMGg4UE1XNlEzUjdIdl9ERHlUSVc0S1JkaEgtNnBfN3J6SFVTYTNwc05GSXcxRjh0VXB5UHRfeGRjRXI4M2VCSGpERnJIcFlKVG05d01JQjluZHVhdm0zMklxVXY5X0d5X2J0Tg?oc=5",
+          "fonte": "VanEck"
         }
       ],
-      "comentario": "Com uma subida de +0,82%, o ETF global beneficia do bom momento nas ações dos mercados desenvolvidos. A proteção cambial em euros ajuda a mitigar o risco de divisa. Sugere-se acompanhar se a concentração do índice se alinha com a sua tolerância ao risco."
+      "comentario": "Desempenho praticamente estavel (-0,12%). A cobertura cambial em euros protege contra flutuacoes do dolar, servindo como um nucleo diversificado e equilibrado para a sua carteira num dia de ligeira aversao ao risco."
     },
     {
       "ticker": "IUES.AS",
@@ -5986,79 +5538,23 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 151.24,
-        "fecho_anterior": 149.94,
-        "variacao_pct": 0.8670134720554964
+        "preco_atual": 151.11,
+        "fecho_anterior": 151.21,
+        "variacao_pct": -0.06613319224918611
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-24T08:00:00+00:00",
-              "fecho": 151.14
-            },
-            {
-              "quando": "2026-12-24T08:40:00+00:00",
-              "fecho": 151.16
-            },
-            {
-              "quando": "2026-12-24T08:55:00+00:00",
-              "fecho": 151.17
-            },
-            {
-              "quando": "2026-12-24T09:00:00+00:00",
-              "fecho": 151.1
-            },
-            {
-              "quando": "2026-12-24T09:10:00+00:00",
-              "fecho": 151.09
-            },
-            {
-              "quando": "2026-12-24T09:30:00+00:00",
-              "fecho": 151.18
-            },
-            {
-              "quando": "2026-12-24T10:10:00+00:00",
-              "fecho": 151.21
-            },
-            {
-              "quando": "2026-12-24T10:25:00+00:00",
-              "fecho": 151.21
-            },
-            {
-              "quando": "2026-12-24T10:50:00+00:00",
-              "fecho": 151.2
-            },
-            {
-              "quando": "2026-12-24T11:25:00+00:00",
-              "fecho": 151.2
-            },
-            {
-              "quando": "2026-12-24T12:20:00+00:00",
-              "fecho": 151.22
-            },
-            {
-              "quando": "2026-12-24T12:45:00+00:00",
-              "fecho": 151.21
-            },
-            {
-              "quando": "2026-12-24T12:50:00+00:00",
-              "fecho": 151.21
+              "quando": "2026-12-28T08:04:19+00:00",
+              "fecho": 151.11
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-24T08:00:00+00:00",
-              "fecho": 125.351
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 125.039
-            },
             {
               "quando": "2024-12-30T08:00:00+00:00",
               "fecho": 123.645
@@ -8078,6 +7574,10 @@
             {
               "quando": "2026-12-24T08:00:00+00:00",
               "fecho": 151.21
+            },
+            {
+              "quando": "2026-12-28T08:04:19+00:00",
+              "fecho": 151.11
             }
           ]
         },
@@ -8849,8 +8349,8 @@
               "fecho": 151.21
             },
             {
-              "quando": "2026-12-24T12:51:31+00:00",
-              "fecho": 151.24
+              "quando": "2026-12-28T08:04:19+00:00",
+              "fecho": 151.11
             }
           ]
         }
@@ -8862,22 +8362,22 @@
           "fonte": "Yahoo Finance"
         },
         {
-          "titulo": "Will the S&P 500 Reach 8,500 or 9,000 in 2027? I Don't Care. These 3 Numbers Matter More. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2dRSUdUaEd4MW1sX05ZalpwNmtDT3ZRREVqek9qaXlNUWJuem12SDJxQ1VOY1Y2ZV9vczVkaGhfQlFVazRvcm5QZUt3b2s3WHVpTl9MWTVEOVQ0TEJhUTZLYlVTZzljTjhlS05raTYxUFB5SUVmclNHSDFEZC1TcHRPdFNGQ3B3bXpjUDFMVXFmR0JSMENMR1lkTDN2aC1pUl9rc2Z0S1ZZeU9jZlpyOFhwRllzazZNNzVEdlU2c0hjY2piQmUwLUNQcWlYUQ?oc=5",
+          "titulo": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTdkRlFMUU1PWjRnTlhWTmNUTms1X0F2QjZFM0lrVnc3SFdNbDItMDMtSDFfUHR4X2dPYlV4eEI1UUlXbmMxajU4X2Z1QzJnc2ZWZzcxUFZRdVd4VHdOVDVPN1hSdDNGbmotU0FJNm0tUlZzSGhjMzlUR1NKRExXUHBfOVRjSTU4MHpjMGJMNEs2WnhkSDdNT0ZIVnBMamwxdklEQ2NGbGVrb0tYVUJON21Gb1c5US1qTnBTUmxickNBWmpienJ4SlVpcGVYSlhuVTZLQXNvSGJlS0hGSkFlMGRxX1U3dWdtOE1zRkQ5bw?oc=5",
           "fonte": "The Motley Fool"
         },
         {
-          "titulo": "S&P 500’s 751% shock winner backs Warren Buffett’s will rule - TheStreet",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHplR29laTVLcXg5dTBLN3hFNjhhRHJKM1B6YVFWT2dDajBYd1ZTa0hXakN3SUtUUGdmNlJkc2JCeE5RSVBWOHgwMndNR0FsZ0YtX05sM283eThmdmZqYnFXcTY2YWlBTEZBdDNvSmVZRV9MRWdJQlR1eElpN29TaHBXQjlKeE1EM1BnYkVIb3J1cHhsOXA1ag?oc=5",
-          "fonte": "TheStreet"
+          "titulo": "Dow industrial, S&P 500 and Nasdaq futures point lower after another positive week as Trump announces Cuba strike; Oil prices slide, then rebound - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTy1vbFd1NWg2Ny13RnB2cWRfc0Y1UVVpWmVmN296ckRKRzhwR1o1aWFHSGVNRTJNaGwxdmdXYzRSdjNZMk01VWZKNHd4R0VTaWpleW5tZ0FoaFVEYWxuN3ZuWnp6VUFkcWtVWHdlTlA2eDlxclloRDQweF81UHZpU19Rd2RTcVNhNkFleWZfZHdIcFEyQUpwcGRiRmJwa25IY2xiNzhWM04xeDNGTzg4WnBGcUd2cmNGSXo5Zl9rcWFOVkhzcGNYVk9KalRlcXBX?oc=5",
+          "fonte": "MarketWatch"
         },
         {
-          "titulo": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
-          "fonte": "MarketWatch"
+          "titulo": "Wells Fargo Experts: S&P 500 Could Gain 12%-14% in 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHpRLXZBQ0dXQnF2a3kxMEh0NVJZLW9kSXdGbUZnbHh1NWZHNjdTTXY0WDNjcExrQ050Y1ZydEZQWDZOX25SY2dOM3ZmeWVnV0E2RWxBbXc2OVlnMDJhWTdESmlzWjBsTnB6eWpfTjRIdHcwd2FxZ2V3ZmZMUEtXcUtPNHF2bnBIbi1BeTFRdW1IV3Q3dW5GNFBGWGliQlFC?oc=5",
+          "fonte": "The Motley Fool"
         }
       ],
-      "comentario": "O S&P 500 com cobertura em euros valorizou +0,87%, sustentado pelo dinamismo dos resultados empresariais nos EUA, nomeadamente no setor tecnológico. Pode considerar manter a posição, avaliando pontualmente se a dependência das grandes empresas tecnológicas se adequa à sua estratégia."
+      "comentario": "O mercado norte-americano recuou apenas 0,07%. Apesar das incertezas politicas e fiscais nos EUA, as perspetivas de lucros empresariais mantem-se razoaveis. Sugere-se manter a posicao focada no longo prazo."
     },
     {
       "ticker": "0P0000X83O.F",
@@ -8892,24 +8392,11 @@
       "historico": {
         "intradiario": {
           "ok": true,
-          "pontos": [
-            {
-              "quando": "2026-12-23T07:00:00+00:00",
-              "fecho": 6.94
-            }
-          ]
+          "pontos": []
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-23T07:00:00+00:00",
-              "fecho": 7.6
-            },
-            {
-              "quando": "2024-12-27T07:00:00+00:00",
-              "fecho": 7.61
-            },
             {
               "quando": "2024-12-30T07:00:00+00:00",
               "fecho": 7.58
@@ -12757,22 +12244,22 @@
           "fonte": "Kiplinger"
         },
         {
+          "titulo": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
+          "fonte": "Reuters"
+        },
+        {
+          "titulo": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYzByV2VMejRSc2tXekVfZ1otTTRnWXhwNjlSSWtPUkllYk9RU1N3NU9OY2VKWDdhTXpqNUZKaDNLRXpIaUQ2X1BnRnZKYjUtb1VXQ1BmdFFPTnpDSnVFaGdvR29pRFFTeWk2TW9BbHpEdDN5WGRkTEpnUWg2UlE3TTRFZUtxYjlVeEk3cFhjUjlCZXFNV3pONXdCVkxhQjVoUzJ3UVhMX0h4bE9yNDFNTGhJcXNCanpjSkdFR3dWWUd1RFRXeVN5QlgzSTFjMHJIWXdjSVJPNTJJX2hRTlY3NGFoTGozdERMOFhiYm5ub0JYQkFYdy1paEVB?oc=5",
+          "fonte": "TradingView"
+        },
+        {
           "titulo": "A Cheap Amundi ETF for Investing in the Global Bond Market - Morningstar",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RjWlV0cGhZS2NxVFBYc3ZOTkEwMC1uWmJDeW1PSHU1d3VUblE1V0ZmUzNCWUhsLU1yODNmRU1hQlQxZEJGbldudnBRUXBoOVdfVEdvek5CSzZhVHN5eUhNdHZPZDJBcV9XRktMd3dVMU5DdkpPUEVmTGpyNWw4YU01cFktTmFCd040bktubWY?oc=5",
           "fonte": "Morningstar"
-        },
-        {
-          "titulo": "It's a Buyer's Market for Bonds and Other Fixed-Income Assets - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWNXalI2eHFzRFNad1p4NFRFN3Q1cXh5cmZORUY0aFFVMXV6SnJXNGtUSmd0TU9MWXB0T2FGMjhwNmZ4NHlrUHlUZ1JxUk9HbnJXdUlIUERiaHNWbU8xZXUtWVNiN3BnUXpBV0paRHpjeWh4VnhFb1hxdHRGU2M4UU1EZ1dJZUFwaTJRLTIyOGV5OW1EUklEcl92UFJSUQ?oc=5",
-          "fonte": "Yahoo Finance"
-        },
-        {
-          "titulo": "Higher yields are only half the story. Why bond pros see more upside in 2027 - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tVjJHXzNTdl9OVFVQcUdqTlVDanRrSDNWYjlOS2FvM3ptY2lscXpWbGZ3dmFsTnYzRHZVdm9FSV9UN3A2cTlZYlMzdmhTOU5jVVVDT2hKcml3QjdHZmwwd1N5eHRNb1BUSzN3VUx3?oc=5",
-          "fonte": "CNBC"
         }
       ],
-      "comentario": "O fundo de obrigações PIMCO manteve-se estável (+0,00%). Num ambiente de taxas de juro ainda elevadas, os ativos de rendimento fixo oferecem uma base de estabilidade e rendimento à carteira. Poderá ponderar a sua manutenção para diversificar e amortecer a volatilidade acionista."
+      "comentario": "O fundo de obrigacoes manteve-se inalterado (0,00%). Cumpre o seu papel primordial de amortecer a volatilidade dos ativos de risco da carteira, sendo uma boa base de estabilidade."
     },
     {
       "ticker": "IMAE.AS",
@@ -12780,235 +12267,23 @@
       "categoria": "posicao",
       "preco": {
         "ok": true,
-        "preco_atual": 107.89,
-        "fecho_anterior": 107.345,
-        "variacao_pct": 0.5077087894173009
+        "preco_atual": 107.785,
+        "fecho_anterior": 107.89,
+        "variacao_pct": -0.09732134581518581
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-24T08:00:00+00:00",
-              "fecho": 107.66
-            },
-            {
-              "quando": "2026-12-24T08:05:00+00:00",
-              "fecho": 107.74
-            },
-            {
-              "quando": "2026-12-24T08:10:00+00:00",
-              "fecho": 107.61
-            },
-            {
-              "quando": "2026-12-24T08:15:00+00:00",
-              "fecho": 107.72
-            },
-            {
-              "quando": "2026-12-24T08:20:00+00:00",
-              "fecho": 107.7
-            },
-            {
-              "quando": "2026-12-24T08:35:00+00:00",
-              "fecho": 107.75
-            },
-            {
-              "quando": "2026-12-24T08:40:00+00:00",
-              "fecho": 107.735
-            },
-            {
-              "quando": "2026-12-24T08:45:00+00:00",
-              "fecho": 107.745
-            },
-            {
-              "quando": "2026-12-24T08:50:00+00:00",
-              "fecho": 107.775
-            },
-            {
-              "quando": "2026-12-24T08:55:00+00:00",
-              "fecho": 107.8
-            },
-            {
-              "quando": "2026-12-24T09:00:00+00:00",
-              "fecho": 107.885
-            },
-            {
-              "quando": "2026-12-24T09:05:00+00:00",
-              "fecho": 107.895
-            },
-            {
-              "quando": "2026-12-24T09:10:00+00:00",
-              "fecho": 107.915
-            },
-            {
-              "quando": "2026-12-24T09:25:00+00:00",
-              "fecho": 107.72
-            },
-            {
-              "quando": "2026-12-24T09:30:00+00:00",
-              "fecho": 107.885
-            },
-            {
-              "quando": "2026-12-24T09:35:00+00:00",
-              "fecho": 107.89
-            },
-            {
-              "quando": "2026-12-24T09:40:00+00:00",
-              "fecho": 107.905
-            },
-            {
-              "quando": "2026-12-24T09:45:00+00:00",
-              "fecho": 107.915
-            },
-            {
-              "quando": "2026-12-24T09:50:00+00:00",
-              "fecho": 107.925
-            },
-            {
-              "quando": "2026-12-24T09:55:00+00:00",
-              "fecho": 107.93
-            },
-            {
-              "quando": "2026-12-24T10:00:00+00:00",
-              "fecho": 107.945
-            },
-            {
-              "quando": "2026-12-24T10:05:00+00:00",
-              "fecho": 107.94
-            },
-            {
-              "quando": "2026-12-24T10:10:00+00:00",
-              "fecho": 107.9
-            },
-            {
-              "quando": "2026-12-24T10:15:00+00:00",
-              "fecho": 107.895
-            },
-            {
-              "quando": "2026-12-24T10:20:00+00:00",
-              "fecho": 107.895
-            },
-            {
-              "quando": "2026-12-24T10:25:00+00:00",
-              "fecho": 107.885
-            },
-            {
-              "quando": "2026-12-24T10:30:00+00:00",
-              "fecho": 107.76
-            },
-            {
-              "quando": "2026-12-24T10:35:00+00:00",
-              "fecho": 107.825
-            },
-            {
-              "quando": "2026-12-24T10:40:00+00:00",
-              "fecho": 107.85
-            },
-            {
-              "quando": "2026-12-24T10:45:00+00:00",
-              "fecho": 107.86
-            },
-            {
-              "quando": "2026-12-24T10:50:00+00:00",
-              "fecho": 107.76
-            },
-            {
-              "quando": "2026-12-24T10:55:00+00:00",
-              "fecho": 107.88
-            },
-            {
-              "quando": "2026-12-24T11:05:00+00:00",
-              "fecho": 107.87
-            },
-            {
-              "quando": "2026-12-24T11:10:00+00:00",
-              "fecho": 107.87
-            },
-            {
-              "quando": "2026-12-24T11:15:00+00:00",
-              "fecho": 107.88
-            },
-            {
-              "quando": "2026-12-24T11:25:00+00:00",
-              "fecho": 107.8
-            },
-            {
-              "quando": "2026-12-24T11:30:00+00:00",
-              "fecho": 107.855
-            },
-            {
-              "quando": "2026-12-24T11:35:00+00:00",
-              "fecho": 107.865
-            },
-            {
-              "quando": "2026-12-24T11:40:00+00:00",
-              "fecho": 107.875
-            },
-            {
-              "quando": "2026-12-24T11:45:00+00:00",
-              "fecho": 107.86
-            },
-            {
-              "quando": "2026-12-24T11:50:00+00:00",
-              "fecho": 107.84
-            },
-            {
-              "quando": "2026-12-24T12:00:00+00:00",
-              "fecho": 107.885
-            },
-            {
-              "quando": "2026-12-24T12:10:00+00:00",
-              "fecho": 107.885
-            },
-            {
-              "quando": "2026-12-24T12:15:00+00:00",
-              "fecho": 107.88
-            },
-            {
-              "quando": "2026-12-24T12:20:00+00:00",
-              "fecho": 107.8
-            },
-            {
-              "quando": "2026-12-24T12:25:00+00:00",
-              "fecho": 107.77
-            },
-            {
-              "quando": "2026-12-24T12:30:00+00:00",
-              "fecho": 107.78
-            },
-            {
-              "quando": "2026-12-24T12:35:00+00:00",
-              "fecho": 107.75
-            },
-            {
-              "quando": "2026-12-24T12:40:00+00:00",
-              "fecho": 107.71
-            },
-            {
-              "quando": "2026-12-24T12:45:00+00:00",
-              "fecho": 107.84
-            },
-            {
-              "quando": "2026-12-24T12:50:00+00:00",
-              "fecho": 107.84
-            },
-            {
-              "quando": "2026-12-24T13:00:00+00:00",
-              "fecho": 107.89
+              "quando": "2026-12-28T08:04:30+00:00",
+              "fecho": 107.785
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-24T08:00:00+00:00",
-              "fecho": 76.85
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 78.34
-            },
             {
               "quando": "2024-12-30T08:00:00+00:00",
               "fecho": 77.95
@@ -15036,6 +14311,10 @@
             {
               "quando": "2026-12-24T08:00:00+00:00",
               "fecho": 107.89
+            },
+            {
+              "quando": "2026-12-28T08:04:30+00:00",
+              "fecho": 107.785
             }
           ]
         },
@@ -15867,8 +15146,8 @@
               "fecho": 107.89
             },
             {
-              "quando": "2026-12-24T13:00:15+00:00",
-              "fecho": 107.89
+              "quando": "2026-12-28T08:04:30+00:00",
+              "fecho": 107.785
             }
           ]
         }
@@ -15895,7 +15174,7 @@
           "fonte": "Yahoo Finance"
         }
       ],
-      "comentario": "O mercado europeu registou um avanço moderado de +0,51%. Apesar de alguma incerteza quanto ao crescimento económico na região e ao rumo das taxas do BCE, o ETF continua a ser um pilar de diversificação. Poderá fazer sentido monitorizar os setores energéticos e bancários."
+      "comentario": "O acionista europeu caiu 0,10%, pressionado pelos setores da energia e banca. Vale a pena monitorizar as decisoes do Banco Central Europeu sobre taxas de juro antes de alterar a ponderacao."
     },
     {
       "ticker": "SEMI.AS",
@@ -15903,147 +15182,23 @@
       "categoria": "watchlist",
       "preco": {
         "ok": true,
-        "preco_atual": 15.738,
-        "fecho_anterior": 15.498,
-        "variacao_pct": 1.5485869144405744
+        "preco_atual": 15.232,
+        "fecho_anterior": 15.738,
+        "variacao_pct": -3.2151480493074107
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-24T08:00:00+00:00",
-              "fecho": 15.744
-            },
-            {
-              "quando": "2026-12-24T08:05:00+00:00",
-              "fecho": 15.7
-            },
-            {
-              "quando": "2026-12-24T08:10:00+00:00",
-              "fecho": 15.698
-            },
-            {
-              "quando": "2026-12-24T08:30:00+00:00",
-              "fecho": 15.728
-            },
-            {
-              "quando": "2026-12-24T08:35:00+00:00",
-              "fecho": 15.712
-            },
-            {
-              "quando": "2026-12-24T09:00:00+00:00",
-              "fecho": 15.716
-            },
-            {
-              "quando": "2026-12-24T09:05:00+00:00",
-              "fecho": 15.708
-            },
-            {
-              "quando": "2026-12-24T09:10:00+00:00",
-              "fecho": 15.7
-            },
-            {
-              "quando": "2026-12-24T09:20:00+00:00",
-              "fecho": 15.72
-            },
-            {
-              "quando": "2026-12-24T09:35:00+00:00",
-              "fecho": 15.706
-            },
-            {
-              "quando": "2026-12-24T09:40:00+00:00",
-              "fecho": 15.706
-            },
-            {
-              "quando": "2026-12-24T09:55:00+00:00",
-              "fecho": 15.738
-            },
-            {
-              "quando": "2026-12-24T10:00:00+00:00",
-              "fecho": 15.738
-            },
-            {
-              "quando": "2026-12-24T10:05:00+00:00",
-              "fecho": 15.74
-            },
-            {
-              "quando": "2026-12-24T10:15:00+00:00",
-              "fecho": 15.726
-            },
-            {
-              "quando": "2026-12-24T10:30:00+00:00",
-              "fecho": 15.74
-            },
-            {
-              "quando": "2026-12-24T10:45:00+00:00",
-              "fecho": 15.72
-            },
-            {
-              "quando": "2026-12-24T11:05:00+00:00",
-              "fecho": 15.74
-            },
-            {
-              "quando": "2026-12-24T11:25:00+00:00",
-              "fecho": 15.744
-            },
-            {
-              "quando": "2026-12-24T11:40:00+00:00",
-              "fecho": 15.788
-            },
-            {
-              "quando": "2026-12-24T11:45:00+00:00",
-              "fecho": 15.782
-            },
-            {
-              "quando": "2026-12-24T11:50:00+00:00",
-              "fecho": 15.8
-            },
-            {
-              "quando": "2026-12-24T12:05:00+00:00",
-              "fecho": 15.756
-            },
-            {
-              "quando": "2026-12-24T12:10:00+00:00",
-              "fecho": 15.762
-            },
-            {
-              "quando": "2026-12-24T12:15:00+00:00",
-              "fecho": 15.738
-            },
-            {
-              "quando": "2026-12-24T12:35:00+00:00",
-              "fecho": 15.75
-            },
-            {
-              "quando": "2026-12-24T12:40:00+00:00",
-              "fecho": 15.738
-            },
-            {
-              "quando": "2026-12-24T12:45:00+00:00",
-              "fecho": 15.73
-            },
-            {
-              "quando": "2026-12-24T12:50:00+00:00",
-              "fecho": 15.73
-            },
-            {
-              "quando": "2026-12-24T13:00:00+00:00",
-              "fecho": 15.738
+              "quando": "2026-12-28T08:04:26+00:00",
+              "fecho": 15.232
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-24T08:00:00+00:00",
-              "fecho": 7.393
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 7.372
-            },
             {
               "quando": "2024-12-30T08:00:00+00:00",
               "fecho": 7.253
@@ -18071,6 +17226,10 @@
             {
               "quando": "2026-12-24T08:00:00+00:00",
               "fecho": 15.738
+            },
+            {
+              "quando": "2026-12-28T08:04:26+00:00",
+              "fecho": 15.232
             }
           ]
         },
@@ -19204,6 +18363,10 @@
             {
               "quando": "2026-12-20T23:00:00+00:00",
               "fecho": 15.738
+            },
+            {
+              "quando": "2026-12-28T08:04:26+00:00",
+              "fecho": 15.232
             }
           ]
         }
@@ -19220,17 +18383,17 @@
           "fonte": "Yahoo Finance"
         },
         {
-          "titulo": "KOSPI rises 9.7% for year excluding Samsung Electronics and SK hynix - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaHNuVmY5WkVpVFhGaEd2THdSLVF2QUtoY0ItVEp6MUYzbEtPUThFQ3dkOFlwcEh1eUkwUTZaZTREcnVDWnp4N3ZHd3Q3cDExamRaQWNFMFdGOF9LWm1DZGZiZkdjcVQ3TWxGTmU3UnhCTWkwd1VGMzFlRm9GRmg1eNIBlAFBVV95cUxOeGlER2VCUlpoVGNqdWl2ZnRTaV91eTg2M3pwWVQzdGprOWlTbzQza3hvZ3piN05KVlcyNVUteFdqVE8tOHpvNTFtZ25wdXEtUnVoQmh3U3JGTmNFZC03bTA1UWVyU3llOEdXODAtTkVhaE9yS2tkRm9BaFMzRjdrTUZTVTBaZnlFNnVQbDdJbVpPWUg4?oc=5",
-          "fonte": "Chosunbiz"
+          "titulo": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
+          "fonte": "Yahoo Finance"
         },
         {
-          "titulo": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXNoOWdNOFpyd2RSTnRFV1E2eUF3d1VVOGlVNVFraHlfajBjNDQtd1d5U2Q0emNlRFZPUTFydGY0NXdQcmtUN0drSUhfTzFoN0lVdFBGUlpKeFlmR3gzZHBNNHlXUWFOVkRSek9PX01tYTY5dy1mci1sa1MxNEo3d2U0NTVKZnpaWGJsUXpzNURzSmpXQ2NleDNOTXpGSnczOUdQM0NhMWpiY21XQmNUS1hiYkF6NzU5a3lkTDBTMWdTT0ZwNElUSEptakN0cmM?oc=5",
-          "fonte": "Barchart.com"
+          "titulo": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU0xpT0FxSlpXY2tBLUUtMERkaUNUWFR3eUJlOGExQnl2SThDRnJFNm5GUUNUV2lRaUx6Vmo1TDNkTXlWQXVGS3c0LTZWcmxCZmVFR2hYNnRpMlFwdW5OOGVLUGxNbVhRYlhkMGNPNlJwSTBmNGpCYkVlbFZWcTZ0dUdoTTJVN002bkJMbEpLbTRaT3laY3pF?oc=5",
+          "fonte": "Yahoo Finance"
         }
       ],
-      "comentario": "Destaca-se como o melhor desempenho do dia, a subir +1,55%, impulsionado pela forte procura associada à inteligência artificial. Dada a volatilidade típica do setor dos semicondutores, pode ser prudente gerir o peso deste ativo na carteira para evitar uma exposição excessiva."
+      "comentario": "Queda acentuada de 3,22%, motivada pelas restricoes de exportacao de semicondutores e volatilidade no setor de IA. Se tem conviccao no setor a longo prazo, correcoes fortes podem ser oportunidades de analise para reforcos faseados."
     },
     {
       "ticker": "SGLD.AS",
@@ -19238,139 +18401,23 @@
       "categoria": "watchlist",
       "preco": {
         "ok": true,
-        "preco_atual": 327.0,
-        "fecho_anterior": 323.09,
-        "variacao_pct": 1.210189111393118
+        "preco_atual": 323.93,
+        "fecho_anterior": 327.19,
+        "variacao_pct": -0.9963629695284058
       },
       "historico": {
         "intradiario": {
           "ok": true,
           "pontos": [
             {
-              "quando": "2026-12-24T08:00:00+00:00",
-              "fecho": 328.79
-            },
-            {
-              "quando": "2026-12-24T08:05:00+00:00",
-              "fecho": 329.08
-            },
-            {
-              "quando": "2026-12-24T08:10:00+00:00",
-              "fecho": 329.02
-            },
-            {
-              "quando": "2026-12-24T08:20:00+00:00",
-              "fecho": 329.1
-            },
-            {
-              "quando": "2026-12-24T08:25:00+00:00",
-              "fecho": 329.37
-            },
-            {
-              "quando": "2026-12-24T08:55:00+00:00",
-              "fecho": 329.26
-            },
-            {
-              "quando": "2026-12-24T09:05:00+00:00",
-              "fecho": 329.5
-            },
-            {
-              "quando": "2026-12-24T09:15:00+00:00",
-              "fecho": 329.7
-            },
-            {
-              "quando": "2026-12-24T09:30:00+00:00",
-              "fecho": 329.01
-            },
-            {
-              "quando": "2026-12-24T09:40:00+00:00",
-              "fecho": 329.01
-            },
-            {
-              "quando": "2026-12-24T09:45:00+00:00",
-              "fecho": 328.88
-            },
-            {
-              "quando": "2026-12-24T09:50:00+00:00",
-              "fecho": 329.0
-            },
-            {
-              "quando": "2026-12-24T10:00:00+00:00",
-              "fecho": 329.17
-            },
-            {
-              "quando": "2026-12-24T10:10:00+00:00",
-              "fecho": 328.78
-            },
-            {
-              "quando": "2026-12-24T10:25:00+00:00",
-              "fecho": 328.55
-            },
-            {
-              "quando": "2026-12-24T10:35:00+00:00",
-              "fecho": 328.18
-            },
-            {
-              "quando": "2026-12-24T10:45:00+00:00",
-              "fecho": 328.34
-            },
-            {
-              "quando": "2026-12-24T10:50:00+00:00",
-              "fecho": 328.28
-            },
-            {
-              "quando": "2026-12-24T11:00:00+00:00",
-              "fecho": 328.32
-            },
-            {
-              "quando": "2026-12-24T11:05:00+00:00",
-              "fecho": 328.4
-            },
-            {
-              "quando": "2026-12-24T11:10:00+00:00",
-              "fecho": 328.51
-            },
-            {
-              "quando": "2026-12-24T11:15:00+00:00",
-              "fecho": 328.39
-            },
-            {
-              "quando": "2026-12-24T11:20:00+00:00",
-              "fecho": 328.05
-            },
-            {
-              "quando": "2026-12-24T11:40:00+00:00",
-              "fecho": 328.0
-            },
-            {
-              "quando": "2026-12-24T11:55:00+00:00",
-              "fecho": 327.45
-            },
-            {
-              "quando": "2026-12-24T12:10:00+00:00",
-              "fecho": 327.4
-            },
-            {
-              "quando": "2026-12-24T12:30:00+00:00",
-              "fecho": 327.13
-            },
-            {
-              "quando": "2026-12-24T12:50:00+00:00",
-              "fecho": 327.19
+              "quando": "2026-12-28T08:04:13+00:00",
+              "fecho": 323.93
             }
           ]
         },
         "diario": {
           "ok": true,
           "pontos": [
-            {
-              "quando": "2024-12-24T08:00:00+00:00",
-              "fecho": 242.27
-            },
-            {
-              "quando": "2024-12-27T08:00:00+00:00",
-              "fecho": 241.7
-            },
             {
               "quando": "2024-12-30T08:00:00+00:00",
               "fecho": 241.37
@@ -21390,6 +20437,10 @@
             {
               "quando": "2026-12-24T08:00:00+00:00",
               "fecho": 327.19
+            },
+            {
+              "quando": "2026-12-28T08:04:13+00:00",
+              "fecho": 323.93
             }
           ]
         },
@@ -21869,8 +20920,8 @@
               "fecho": 327.19
             },
             {
-              "quando": "2026-12-24T12:53:42+00:00",
-              "fecho": 327.0
+              "quando": "2026-12-28T08:04:13+00:00",
+              "fecho": 323.93
             }
           ]
         }
@@ -21882,22 +20933,22 @@
           "fonte": "investingLive"
         },
         {
+          "titulo": "Gold, silver prices today 28 December, Monday: Check 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Chennai - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQU5SclpfOUVIM0dzVjRvanU0TWtxRUZwWlJiakptMUJkZllaTjlMNldOdGZSa0Y2WGZSRVNReHM2M2Z4VjN5MTJKYUxJZk1NSkFKUk96RjRTMFU1c1Z1U1NLQ09YWHhjVFdnRG1FUFdOaklldmVncE5tVmk3MUo1NWdFRC15ZDh5VDZCckdaWGk2NnFPcXkzbjh5aVdiejhESTJNeGRmLThWeFd0RTB5TjloUXJKMVBiY0xpMTNMSGRiM29iTDNaREZnUGJiSlNtZ0JuY3g3Y0NCLVhYZmtJQ1p4Ql9Zb3c3SFF5T2JQcEg4RlVSMmFmclhwN1BvMnp10gGGAkFVX3lxTE50WlV4amRhT1ZGamQxYkExWER1TjJFQVd4ZlVrTlNvTUxqSHN4M19YUnd0am5ZT1Q3bDFFbmZ6djhKTUs0YmNzN2o0TlNxWlBLZzg4aVhrdEFGeTFwS01tWVF6NG5tMF9QY3RmekROOUVJdjlLWkhzTkNVRjF3ZTVEdUVEcWJ3T3ZBdi01MTFWaHBKa1BTcTI2b0NyWnFfS0VfdnQ5YVdBMHlYVHhCMXVmX2dlZ096YTdybVl5bUhpREhORjBfc1dvQ2VUSjZxYkhBYUZwc281RkNvWUJmVlc5SEgxRDNaQUdxN2ZFQlpwUWY2NjJGcS1KZjB6RXlmOUd6RDJ2Zmc?oc=5",
+          "fonte": "Livemint"
+        },
+        {
           "titulo": "Gold Price Forecast: Gold, silver prices likely to remain volatile this week amid thin holiday trading - The Times of India",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWQ3OGlTamtKQWhWTTJfcmFvVWw0MmgzUFZQdnNfaFNjNkZHSjJfWXZFbjdoMkxzbkFGMWthRnRGV0RSZTl4Z3pMaldKU191UHhuQTZZNjdCbG1CdWhZTVFPVDREd3lRRmtObEVqRk5IeUhIRk5qWURybkVFNVFIOFljX0lvRFlienU2bVBBcnF0OG56aXB2b2VnaFdPNzAyclFvN3A2dVpkanFKVTZoQ2VVWk1qRFhyWnVLRkFDdjZ5N0ZkZTFOMGRQQ2Z6eFlHZm04aHh3dUt0UXdjV2VVanNuZVpqM2h2NV9iREFTNzVXMk1MX2V2MFd3?oc=5",
           "fonte": "The Times of India"
         },
         {
-          "titulo": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027? - The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWtxdkthM0lGVk5maFV3emswYXdDTmlKYnROczYzNlZ3WU81eXNqTnhBSmhKMDJBb1VLZFNZUVh6bm5GRFpZbk1ObW5CQ281NGRydDBmSmJKYnplRjdLM1JFeE9LV3NOQl82RXh1VzBkdjNBbHBERTJodHpkWG1EYzFxZUlBVk5PSnJvYTlkQWRlb3kwQzBXOTBJNDMzS29HWklqcWl6WWVLQ3ZQWkhRdExDaGdCZ1JrT0RDbWRwUGRJaEtpVGhkY9IBzwFBVV95cUxNQnFXNnE0U2REN0laSTVJUjRFTElVdkVZdDMwUTByYXBoQllRQ1h2b0VTbm51YVI4T2k0ZE1mWXNHWkphRkZfdDFuRHh6WExfaUd6bWZFMVdYSklOVnJHY1BHV2N5VmpENm9pODRPemtCYklRVzN4LWtYTngwZlVBZ1pUUWJ2b3NUNEFkc3o3c3BUbVpldzRIVEkyTi1OX2h6QXU4b0w0VXZEX1ptTWV6ZFNUZkJpZGNTTXFoVjU3NE94WTJRNG52enNaakdnYkk?oc=5",
-          "fonte": "The Indian Express"
-        },
-        {
-          "titulo": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure - Kitco",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
-          "fonte": "Kitco"
+          "titulo": "Gold price in India: Rates on December 28 - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlo5eXZBa1o5dHJXVUZqWnpaXzVVVGs0eGFqT25hdFJGcDZ3M2NxUUNYTnZKalNKTFRmT2FRbEJwcFk4djJzdmQwc2pXNWNYWUJ2Q1Zyd09Zd1NwcG9PbHN5dThpUzVlM0gyWDkzZ2pvNExpNzRPVkkxaHM2STk5WXZLX2FHWVBfZlVFUlJyTjNiYTVaTVlvam90WVVueVpwZzRlaDNB?oc=5",
+          "fonte": "FXStreet"
         }
       ],
-      "comentario": "O ouro valorizou +1,21%, reforçando o seu papel tradicional de proteção e reserva de valor num contexto de incerteza económica e volatilidade. Poderá ponderar a sua utilidade continuada para equilibrar o risco global dos restantes ativos acionistas da carteira."
+      "comentario": "O ouro recuou 1,00% num contexto de menor liquidez. Continua a ser um ativo relevante para diversificacao e protecao contra incertezas geopoliticas ou pressoes inflacionistas."
     }
   ]
 }
